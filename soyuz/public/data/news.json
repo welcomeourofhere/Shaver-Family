@@ -2,7 +2,7 @@
   "version": 1,
   "groupId": -210007626,
   "groupUrl": "https://vk.ru/soyuz_kirov",
-  "generatedAt": "2026-12-02T00:19:52.083597+03:00",
+  "generatedAt": "2026-12-03T05:30:36.284359+03:00",
   "source": "official-vk-api",
   "items": [
     {
@@ -118,7 +118,7 @@
           }
         ],
         "sourceSha256": "e999f10c5b8378563036364acaaf38a9fc80a24645092b9f7ebf07aa5b8439d7",
-        "sourceKey": "501f5172eddd5cf99093a3e81f0dbc1e693c963bfc3ca2ff65a492b20bfe0c83",
+        "sourceKey": "a7ea5f677248b9ce103329a052bac560a06851703b5a5b1ad90158fd95e95264",
         "sourceWidth": 896,
         "sourceHeight": 1200
       }
