@@ -1,0 +1,43 @@
+{
+  "profile": "webp-v1",
+  "source": "https://sun9-9.userapi.com/s/v1/ig2/hpRq22dxImEgaKLX9dCCobbfCQocTOSftYCZ8ABJTNnhU2wpSN0JwDed5RKOqvOropesTIBxX5CsKI2HbR227Mo8ZBKHVA.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
+  "selected_source": "https://sun9-9.userapi.com/s/v1/ig2/hpRq22dxImEgaKLX9dCCobbfCQocTOSftYCZ8ABJTNnhU2wpSN0JwDed5RKOqvOropesTIBxX5CsKI2HbR227Mo8ZBKHVA.jpg?quality=95&crop=0,0,1024,1536&as=32x48,48x72,72x108,108x162,160x240,240x360,360x540,480x720,540x810,640x960,720x1080,1024x1536&from=bu&cs=1024x0",
+  "cropped": false,
+  "variants": [
+    {
+      "url": "https://welcomeourofhere.github.io/Shaver-Family/data/media/news-7e60ae3d277d28a14927.webp",
+      "path": "data/media/news-7e60ae3d277d28a14927.webp",
+      "width": 160,
+      "height": 240,
+      "bytes": 6764
+    },
+    {
+      "url": "https://welcomeourofhere.github.io/Shaver-Family/data/media/news-d80ba87dee6c18765b95.webp",
+      "path": "data/media/news-d80ba87dee6c18765b95.webp",
+      "width": 320,
+      "height": 480,
+      "bytes": 16264
+    },
+    {
+      "url": "https://welcomeourofhere.github.io/Shaver-Family/data/media/news-1c4e6ee7ca97db5e9533.webp",
+      "path": "data/media/news-1c4e6ee7ca97db5e9533.webp",
+      "width": 640,
+      "height": 960,
+      "bytes": 44472
+    },
+    {
+      "url": "https://welcomeourofhere.github.io/Shaver-Family/data/media/news-f1ef67cee6d21e589d7c.webp",
+      "path": "data/media/news-f1ef67cee6d21e589d7c.webp",
+      "width": 960,
+      "height": 1440,
+      "bytes": 82736
+    },
+    {
+      "url": "https://welcomeourofhere.github.io/Shaver-Family/data/media/news-c57bf19b1f463c489a4c.webp",
+      "path": "data/media/news-c57bf19b1f463c489a4c.webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 95642
+    }
+  ]
+}
